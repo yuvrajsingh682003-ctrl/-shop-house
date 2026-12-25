@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>Offline - Shop House</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f0f9ff;
+      color: #0f172a;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      padding: 18px;
+      box-sizing: border-box;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #bae6fd;
+      border-radius: 16px;
+      max-width: 400px;
+      width: 100%;
+      padding: 26px 22px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(30, 58, 138, 0.08);
+    }
+    .icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      margin: 0 auto 12px;
+      display: block;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.35rem; color: #1e3a8a; }
+    p { margin: 0 0 18px; font-size: 0.94rem; color: #475569; line-height: 1.45; }
+    .btns { display: flex; flex-direction: column; gap: 9px; }
+    .btn {
+      display: block;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary { background: #1e3a8a; color: #ffffff; }
+    .btn-light { background: #e0f2fe; color: #0369a1; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="/static/icons/icon-192.png" alt="Shop House" class="icon">
+    <h1>You are offline</h1>
+    <p>Please check your mobile data or Wi-Fi connection. Live stock updates and barcode scanning resume automatically once you are back online.</p>
+    <div class="btns">
+      <button type="button" class="btn btn-primary" onclick="location.reload()">Try Again</button>
+      <a class="btn btn-light" href="/">Go to Home</a>
+      <a class="btn btn-light" href="/qr/scan">Open Barcode Scanner</a>
+    </div>
+  </div>
+</body>
+</html>
