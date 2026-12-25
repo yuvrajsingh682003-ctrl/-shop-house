@@ -298,7 +298,7 @@ def _fmt_item(row, rmap, pmap, cutoff):
         "mrp": mrp, "mrp_fmt": (f"{int(mrp):,}" if mrp == int(mrp) else f"{mrp:,.2f}") if mrp else "",
         "discount_pct": disc, "quantity": int(d.get("quantity") or 0),
         "in_stock": int(d.get("in_stock") or 0) == 1 and int(d.get("quantity") or 0) > 0,
-        "image_filename": d.get("image_filename") or "",
+        "image_filename": ("/uploads/" + d["image_filename"]) if d.get("image_filename") else "",
         "photo_count": (1 if d.get("image_filename") else 0) + pmap.get(d["id"], 0),
         "is_trending": int(d.get("is_trending") or 0) == 1,
         "is_new": int(d.get("is_new") or 0) == 1 or (d.get("updated_at") or "") >= cutoff,
